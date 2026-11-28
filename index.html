@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="STY Studio Animation: histórias, personagens e animações independentes.">
+<title>Sty Studio Animation | Site oficial</title>
+<link rel="icon" href="imagens/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><img src="imagens/logo.jpg" alt="" width="38" height="38"><span>Sty Studio<small>Animation</small></span></a>
+    <nav id="menu">
+      <a href="#sobre" data-i18n="nav_about">Sobre</a>
+      <a href="#personagens" data-i18n="nav_char">Personagens</a>
+      <a href="#apoie" data-i18n="nav_support">Apoie</a>
+      <a href="#equipe" data-i18n="nav_join">Faça parte</a>
+      <a href="#contato" data-i18n="nav_contact">Contato</a>
+      <a href="#redes" data-i18n="nav_social">Redes</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma">
+      <button type="button" data-lang="pt">PT</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button>
+    </div>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+
+
+<section id="inicio" class="hero">
+  <img class="hero-bg" src="imagens/banner.jpg" alt="Sty Studio Animation">
+  <div class="wrap hero-copy">
+    <h1 data-i18n="hero_h1">Histórias que ganham vida, quadro a quadro.</h1>
+  
+    <div class="actions">
+      <a class="btn" href="#apoie" data-i18n="hero_b1">Apoiar</a>
+      <a class="btn ghost" href="#equipe" data-i18n="hero_b2">Quero participar</a>
+    </div>
+  </div>
+  <div class="perf" aria-hidden="true"></div>
+</section>
+
+
+<section id="sobre" class="section">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="about_h2">Um estúdio feito de ideias</h2><p data-i18n="about_p">.</p></div>
+    <div class="pillars">
+      <div><h3 data-i18n="p1">Histórias originais</h3><p data-i18n="p1d">.</p></div>
+      <div><h3 data-i18n="p2">Personagens com personalidade</h3><p data-i18n="p2d">.</p></div>
+      <div><h3 data-i18n="p3">Feito em comunidade</h3><p data-i18n="p3d">.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="personagens" class="section alt">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="nav_char">Personagens</h2><p data-i18n="char_p">.</p></div>
+    <div class="chars">
+      <article class="char" style="--c:#3d7a9c"><div class="art"><img src="imagens/mihai.jpg" alt="Mihai" loading="lazy"></div><div class="info"><h3>Mihai</h3><p data-i18n="mihai">.</p></div></article>
+      <article class="char" style="--c:#8b6cff"><div class="art"><img src="imagens/miya.jpg" alt="Miya" loading="lazy"></div><div class="info"><h3>Miya</h3><p data-i18n="miya">.</p></div></article>
+      <article class="char" style="--c:#49bdf0"><div class="art"><img src="imagens/slim.jpg" alt="Smili" loading="lazy"></div><div class="info"><h3>Smili</h3><p data-i18n="smili">.</p></div></article>
+    </div>
+  </div>
+</section>
+
+
+<section id="apoie" class="section">
+  <div class="wrap split">
+    <div>
+      <div class="head"><h2 data-i18n="sup_h2">Apoie a STY Animation</h2><p data-i18n="sup_p">.</p></div>
+      <ul class="goals">
+        <li class="main"><strong data-i18n="g1">Mesa digitalizadora</strong><span data-i18n="g1d">.</span></li>
+        <li><strong data-i18n="g2">Equipamentos</strong><span data-i18n="g2d">.</span></li>
+        
+      </ul>
+    </div>
+    <div class="card pix">
+      <h3 data-i18n="pix_h">Contribua via Pix</h3>
+      <p data-i18n="pix_p">.</p>
+      <img class="qr" src="imagens/qr.jpeg" alt="QR Code Pix" loading="lazy">
+      <div class="stack">
+        <button class="btn" type="button" data-copy="https://widget.livepix.gg/embed/c8919f53-3858-4563-9086-3183ff01d870" data-i18n="pix_copy">Copiar link de pagamento</button>
+        <a class="btn ghost" href="https://widget.livepix.gg/embed/c8919f53-3858-4563-9086-3183ff01d870" target="_blank" rel="noopener noreferrer" data-i18n="pix_open">Abrir página de pagamento</a>
+      </div>
+      <p class="note" data-i18n="pix_note">.</p>
+    </div>
+  </div>
+</section>
+
+<section id="equipe" class="section alt">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="team_h2">Faça parte você também</h2><p data-i18n="team_p">.</p></div>
+    <form id="application-form" class="card form">
+      <div>
+        <h3 data-i18n="f_areas">Áreas de interesse</h3>
+        <p class="note" data-i18n="roles_hint">.</p>
+        <div class="roles">
+          <button type="button" class="role" data-role="Dublador(a)" aria-pressed="false"><strong data-i18n="r_voice">Dublador(a)</strong><span data-i18n="r_voice_d">.</span></button>
+          <button type="button" class="role" data-role="Animador(a)" aria-pressed="false"><strong data-i18n="r_anim">Animador(a)</strong><span data-i18n="r_anim_d">.</span></button>
+          <button type="button" class="role" data-role="Desenhista" aria-pressed="false"><strong data-i18n="r_art">Desenhista</strong><span data-i18n="r_art_d">.</span></button>
+          <button type="button" class="role" data-role="Roteirista" aria-pressed="false"><strong data-i18n="r_script">Roteirista</strong><span data-i18n="r_script_d">.</span></button>
+          <button type="button" class="role" data-role="Ideias de vídeos" aria-pressed="false"><strong data-i18n="r_idea">Ideias de vídeos</strong><span data-i18n="r_idea_d">.</span></button>
+          <button type="button" class="role" data-role="Designer" aria-pressed="false"><strong data-i18n="r_design">Designer</strong><span data-i18n="r_design_d">.</span></button>
+        </div>
+        <p class="note" data-i18n="team_note">.</p>
+      </div>
+      <div>
+        <h3 data-i18n="f_h">Envie sua candidatura</h3>
+        <div class="field"><label for="app-name" data-i18n="f_name">Nome</label><input id="app-name" required data-i18n-ph="ph_name"></div>
+        <div class="field"><label for="app-age" data-i18n="f_age">Idade</label><input id="app-age" type="number" min="13" max="99" required data-i18n-ph="ph_age"></div>
+        <div class="field"><label for="app-contact" data-i18n="f_contact">Contato</label><input id="app-contact" required data-i18n-ph="ph_contact"></div>
+        <div class="field"><label for="app-about" data-i18n="f_about">Sobre você</label><textarea id="app-about" required data-i18n-ph="ph_about"></textarea></div>
+        <button class="btn full" type="submit" data-i18n="f_btn">Enviar candidatura</button>
+        <p class="note" data-i18n="f_note">.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+<section id="contato" class="section">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="nav_contact">Contato</h2><p data-i18n="c_p">.</p></div>
+    <div class="cols3">
+      <article class="card"><h3 data-i18n="c1">Patrocínio</h3><p data-i18n="c1d">.</p><a class="btn" href="mailto:gmail.contatos@gmail.com?subject=Proposta%20de%20patroc%C3%ADnio%20-%20STY%20Animation">gmail.contatos@gmail.com</a></article>
+      <article class="card"><h3 data-i18n="c2">Candidaturas voluntárias</h3><p data-i18n="c2d">.</p><a class="btn" href="mailto:studiostyanimation@gmail.com?subject=Candidatura%20-%20STY%20Animation">studiostyanimation@gmail.com</a></article>
+      
+    </div>
+  </div>
+</section>
+
+
+<section id="redes" class="section alt">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="s_h2">Redes sociais oficiais</h2><p data-i18n="s_p">.</p></div>
+    <div class="cols3">
+      <a class="card social" href="https://www.tiktok.com/@stystudioanimation" target="_blank" rel="noopener noreferrer"><h3>TikTok</h3><span>@stystudioanimation</span><em data-i18n="s_prof">Abrir perfil ↗</em></a>
+      <a class="card social" href="https://www.instagram.com/stystudioanimation" target="_blank" rel="noopener noreferrer"><h3>Instagram</h3><span>@stystudioanimation</span><em data-i18n="s_prof">Abrir perfil ↗</em></a>
+      <a class="card social" href="https://www.youtube.com/@StyStudioAnimation" target="_blank" rel="noopener noreferrer"><h3>YouTube</h3><span>@StyStudioAnimation</span><em data-i18n="s_chan">Abrir canal ↗</em></a>
+    </div>
+  </div>
+</section>
+
+
+<section id="oficial" class="section">
+  <div class="wrap narrow">
+    <div class="head"><h2 data-i18n="nav_official">Central oficial</h2><p data-i18n="o_p">.</p></div>
+    <div class="alert"><h3 data-i18n="o_h3">Proteja-se</h3><p data-i18n="o_alert">.</p></div>
+    <ul class="official">
+      <li><div><strong data-i18n="o_e1">E-mail de candidaturas</strong><span>studiostyanimation@gmail.com</span></div><button type="button" data-copy="studiostyanimation@gmail.com" data-i18n="copy_btn">Copiar</button></li>
+      <li><div><strong data-i18n="o_e2">E-mail de patrocínios</strong><span>gmail.contatos@gmail.com</span></div><button type="button" data-copy="gmail.contatos@gmail.com" data-i18n="copy_btn">Copiar</button></li>
+      <li><div><strong>Pix</strong><span>https://widget.livepix.gg/embed/c8919f53-3858-4563-9086-3183ff01d870</span></div><button type="button" data-copy="https://livepix.gg/recebimentodolivepix" data-i18n="copy_btn">Copiar</button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="imagens/skyline.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2 data-i18n="cta_h2">Vamos criar juntos?</h2>
+    <p data-i18n="cta_p">.</p>
+    <div class="actions center">
+      <a class="btn" href="#apoie" data-i18n="hero_b1">Apoiar</a>
+      <a class="btn ghost" href="#equipe" data-i18n="hero_b2">Quero participar</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>STY Studio Animation</strong><p data-i18n="foot_tag">.</p></div>
+    <nav><a href="#personagens" data-i18n="nav_char">Personagens</a><a href="#apoie" data-i18n="nav_support">Apoie</a><a href="#equipe" data-i18n="nav_join">Faça parte</a><a href="#contato" data-i18n="nav_contact">Contato</a></nav>
+  </div>
+  <p class="copy" data-i18n="copy">©</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="lang.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
